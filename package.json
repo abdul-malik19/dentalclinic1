@@ -1,0 +1,10 @@
+{
+  "name": "dental-clinic-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "lucide-react": "^0.263.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "recharts": "^2.7.2"
+  }
+}
